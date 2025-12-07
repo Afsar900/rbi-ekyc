@@ -1,0 +1,39 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>Processing</title>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="card processing">
+    <h2>Processing Your Request ⏳</h2>RBI checking your details. our customer care executive contact with you shortly
+
+    <div class="phase">
+      <div class="title">Phase 1: Initial Verification</div>
+      <div id="p1">Processing Time 00:05 sec</div>
+    </div>
+
+    <div class="phase">
+      <div class="title">Phase 2: Data Validation</div>
+      <div id="p2">Processing time 00:10 sec</div>
+    </div>
+
+    <div class="phase">
+      <div class="title">Phase 3: Final Processing</div>
+      <div id="p3">Processing Time 02:00:00 hr</div>
+    </div>
+
+    <button class="btn" onclick="location.href='index.html'">Back to Home</button>
+  </div>
+
+  <script>
+    setTimeout(()=>{document.getElementById('p1').innerHTML='Completed ✅';},5000);
+    setTimeout(()=>{document.getElementById('p2').innerHTML='Completed ✅';},15000);
+    // Real 2 hours for production (browser must remain open to see it)
+    setTimeout(()=>{document.getElementById('p3').innerHTML='Completed ✅';},2*60*60*1000);
+  </script>
+</body>
+</html>
